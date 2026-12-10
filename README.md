@@ -6,4 +6,8 @@ A static, multi-plate atlas of statewide ambient surface water quality monitorin
 - `assets/refs.js` holds every reference. Cite in a plate with `<a data-ref="key"></a>`.
 - `sources/` holds copies of the primary documents the statute and budget plates were checked against.
 
+To edit, extend, publish or fork the atlas, see the [Maintainer's Manual](MAINTAINING.md).
+
+Live site: https://ggearheart.github.io/CA_WQ_Monitoring_Atlas/
+
 Draft. Not an official State publication. Plate IV (Budget) has open figures to confirm before sharing.
