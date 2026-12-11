@@ -62,6 +62,30 @@
   </div>
   <p class="src">Sources: <a data-ref="swrcb2024"></a>; <a data-ref="fees2627"></a>, footnote 1, citing <i>Massachusetts v. United States</i> (1978) 435 U.S. 444; <a data-ref="wdpfgrowth"></a>; <a data-ref="swampint"></a>.</p>
 
+  <h2 id="share">SWAMP's share of the fees collected</h2>
+  <p>The chart divides what SWAMP received from permit fees, staff and contracts together, by all the water quality fees collected that year. In the mid-2000s SWAMP received 11 to 12 cents of each fee dollar. By 2022-23 it received between 6 and 7 cents. Fee revenue more than tripled over the period, from $57 million to $198 million. SWAMP's fee-funded budget did not double.</p>
+  <div class="card">
+    <div class="key"><span><i style="background:var(--s1)"></i>Reported spending or allocation</span><span><i style="background:var(--neutral)"></i>Atlas estimate</span></div>
+    <div id="sharechart"></div>
+  </div>
+  <p class="src">Fees collected: <a data-ref="feesrpts"></a>; <a data-ref="feehandouts"></a>. SWAMP from fees: <a data-ref="feesrpts"></a> for 2004-05 to 2013-14 (actual spending); <a data-ref="feehandouts"></a> for 2014-15 (projected spending); <a data-ref="found2019"></a> for 2018-19 (allotment; the year is the atlas's reading); <a data-ref="swrcb2024"></a> for 2022-23 (allocation). "n/a" marks years with no published SWAMP-only figure.</p>
+  <div class="pending">
+    <b>How to read this chart with care</b>
+    <ul>
+      <li><b>The last two bars are estimates.</b> 2024-25 adds published staff costs ($6.1 million, <a data-ref="wdpfgrowth"></a>) to the $5.8 million contract budget in program records (<a data-ref="swampint"></a>). 2025-26 holds staff costs level, uses the $2.2 million contract budget, and divides by forecast fee revenue. Both assume the contract budget is paid entirely from fees.</li>
+      <li><b>The bases differ.</b> Bars to 2013-14 are actual spending. Later bars are projections or allocations, which can run above or below what was spent.</li>
+      <li><b>Single years jump.</b> Spending rose in 2006-07 and 2009-10 and fell by half in 2012-13. The reports give no reason. The trend across years is more reliable than any one bar.</li>
+      <li><b>A second official series disagrees slightly.</b> The 2012 Resource Alignment report gives fee-funded SWAMP figures for 2004-05 to 2011-12 that differ from the Annual Fees Reports by up to $1.2 million a year (<a data-ref="rar2012"></a>). The shape is the same.</li>
+      <li><b>Seven years have no SWAMP-only figure.</b> From 2014-15 the fee reports fold monitoring into each permit program's costs.</li>
+    </ul>
+  </div>
+  <div class="tbl-scroll card">
+  <table class="req" id="sharetable">
+    <thead><tr><th>Fiscal year</th><th class="num">Fees collected</th><th class="num">SWAMP from fees</th><th class="num">Share</th><th>Basis of the SWAMP figure</th></tr></thead>
+    <tbody></tbody>
+  </table>
+  </div>
+
   <h2>How others split the bill</h2>
   <div class="tbl-scroll card">
   <table class="req">
@@ -95,5 +119,32 @@
 </main>
 <script src="../assets/refs.js"></script>
 <script src="../assets/atlas.js"></script>
+<script>
+(() => {
+  // [fiscal year, fee revenue collected ($ million), SWAMP funding from fees ($ million) or null, basis, estimate?]
+  // Fee revenue: Annual Fees Reports Table 1 "Fee Revenue"; stakeholder fund condition "Regulatory Fees" for 2018-19 to 2022-23; 2025-26 is a forecast.
+  const d = [
+    ["2004-05", 57.445, 6.582, "Actual spending"], ["2005-06", 60.561, 7.056, "Actual spending"],
+    ["2006-07", 62.435, 10.003, "Actual spending"], ["2007-08", 60.959, 6.918, "Actual spending"],
+    ["2008-09", 77.340, 5.198, "Actual spending"], ["2009-10", 74.668, 9.528, "Actual spending"],
+    ["2010-11", 74.864, 6.237, "Actual spending"], ["2011-12", 97.064, 6.934, "Actual spending"],
+    ["2012-13", 99.037, 3.251, "Actual spending"], ["2013-14", 117.158, 6.272, "Actual spending"],
+    ["2014-15", 123.712, 6.808, "Projected spending"], ["2015-16", 116.740, null, ""], ["2016-17", 124.135, null, ""],
+    ["2017-18", 127.491, null, ""], ["2018-19", 144.655, 8.428, "Allotment; year is the atlas's reading"],
+    ["2019-20", 145.753, null, ""], ["2020-21", 153.232, null, ""], ["2021-22", 176.572, null, ""],
+    ["2022-23", 177.454, 11.519, "Allocation"], ["2023-24", 188.049, null, ""],
+    ["2024-25", 197.516, 11.929, "Estimate: $6.1M staff plus $5.8M contracts", true],
+    ["2025-26", 195.264, 8.329, "Estimate: staff held level plus $2.2M contracts; fee revenue is a forecast", true],
+  ];
+  const m = v => "$" + v.toFixed(1) + "M", pct = (a, b) => a / b * 100;
+  vbars(document.getElementById("sharechart"), d.map(([y, fee, sw, basis, est]) => ({
+    k: y.slice(2), v: sw == null ? null : pct(sw, fee), c: est ? "var(--neutral)" : "var(--s1)",
+    tip: `<b>${y}</b><br>Fees collected: ${m(fee)}` + (sw == null ? "<br>No SWAMP-only figure published" :
+      `<br>SWAMP from fees: ${m(sw)}<br>Share: ${pct(sw, fee).toFixed(1)}%<br>${basis}`) })),
+    { fmt: v => v.toFixed(1) + "%", fs: 11, max: 18, h: 320, label: "SWAMP funding from permit fees as a percentage of water quality fees collected, 2004-05 to 2025-26" });
+  document.querySelector("#sharetable tbody").innerHTML = d.map(([y, fee, sw, basis]) =>
+    `<tr><td>${y}</td><td class="num">${m(fee)}</td><td class="num">${sw == null ? "n/a" : m(sw)}</td><td class="num">${sw == null ? "n/a" : pct(sw, fee).toFixed(1) + "%"}</td><td>${basis || "No SWAMP-only figure published"}</td></tr>`).join("");
+})();
+</script>
 </body>
 </html>

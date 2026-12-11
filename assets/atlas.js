@@ -62,6 +62,12 @@ function vbars(host, rows, o = {}) {
   s += `<line x1="${pl}" x2="${W - pr}" y1="${H - pb}" y2="${H - pb}" stroke="var(--axis)"/>`;
   rows.forEach((r, i) => {
     const h = r.v / max * (H - pt - pb), x = pl + i * bw + bw * 0.14, y = H - pb - h, w = bw * 0.72;
+    if (r.v == null) { // a year with no figure: keep its place on the axis, draw no bar
+      s += `<g class="b" data-i="${i}"><rect x="${pl + i * bw}" y="0" width="${bw}" height="${H}" fill="transparent"/>
+      <text x="${x + w / 2}" y="${H - pb - 8}" text-anchor="middle" font-size="12" fill="var(--muted)">n/a</text>
+      <text x="${x + w / 2}" y="${H - pb + 18}" text-anchor="middle" font-size="12" fill="var(--muted)">${esc(r.k)}</text></g>`;
+      return;
+    }
     s += `<g class="b" data-i="${i}"><rect x="${pl + i * bw}" y="0" width="${bw}" height="${H}" fill="transparent"/>
       <rect x="${x}" y="${y}" width="${w}" height="${Math.max(h, 1)}" rx="3" fill="${r.c || "var(--s1)"}"/>
       <text x="${x + w / 2}" y="${y - 6}" text-anchor="middle" font-size="${o.fs || 13}" font-weight="600" fill="var(--ink)">${fmt(r.v)}</text>
@@ -70,7 +76,7 @@ function vbars(host, rows, o = {}) {
   host.innerHTML = s + "</svg>";
   host.querySelectorAll(".b").forEach(g => {
     const r = rows[g.dataset.i];
-    g.addEventListener("mousemove", e => tip.show(r.tip || `<b>${esc(r.k)}</b><br>${fmt(r.v)}`, e));
+    g.addEventListener("mousemove", e => tip.show(r.tip || `<b>${esc(r.k)}</b><br>${r.v == null ? "No figure" : fmt(r.v)}`, e));
     g.addEventListener("mouseleave", tip.hide);
   });
 }

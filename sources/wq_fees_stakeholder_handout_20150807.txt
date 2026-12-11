@@ -1,0 +1,376 @@
+                Water Quality Fees Stakeholder Meeting
+
+DATE:                Friday, August 7, 2015
+
+TIME:                10:00 am – 12:00 pm
+
+LOCATION:            Cal/EPA Headquarters
+                     1001 I Street, Sacramento, CA 95814
+                     Coastal Hearing Room, 2nd Floor
+
+WEBCAST LINK:        http://www.calepa.ca.gov/broadcast/
+
+QUESTIONS:           Fee_Branch@waterboards.ca.gov – Questions received prior to and during
+                     the meeting will be addressed during the meeting unless otherwise
+                     requested.
+
+
+
+AGENDA
+
+1. Welcome and Introductions
+
+2. Waste Discharge Permit Fund Condition (Attachment 1)
+
+3. Waste Discharge Permit Fund – FY 2014‐15 Revenue and Expenditures (Attachment 2)
+
+4. Waste Discharge Permit Fund Budget Cost Drivers (Attachment 3)
+
+5. Waste Discharge Permit Fund – FY 2014‐15 Expenditures by Program (Attachment 4)
+
+6. Waste Discharge Permit Fund – FY 2014‐15 Staffing by Program (Attachment 5)
+
+7. Open Discussion
+                                                                                                 WDPF Fund Condition ($000)
+                                                                                                                                                                                        Forecast             Forecast
+                                                                                                                                                                                                             FY 15-16
+                                                                                                                                                                                                              w/ Fee
+                                                      FY 06-07          FY 07-08          FY 08-09          FY 09-10          FY 10-11      FY 11-12     FY 12-13     FY 13-14     FY 14-15     FY 15-16     Changes
+
+BEGINNING BALANCE                                       $19,131            $17,288            $9,795            $8,204             $6,604    $10,774        $6,403       $3,799       $8,531     $12,839      $12,839
+   Prior Year Adjustments1                               $1,247             $1,807              ($56)          ($3,010)            $2,097    ($1,913)        ($713)      $1,132                     $866         $866
+   Restricted Revenue2                                                                                                                                                  ($5,016)      ($229)       ($229)       ($229)
+Adjusted Beginning Balance                              $20,378           $19,095             $9,739            $5,194            $8,701      $8,861       $5,690          ($85)     $8,302      $13,476      $13,476
+
+Revenue
+   Regulatory Fees                                      $62,435            $60,958           $77,340           $74,902           $74,864     $97,064      $99,037     $117,158     $121,320     $126,848     $113,544
+   Penalty Assesments                                                                                                                                                   $1,212         $229         $229         $229
+   Other3                                                $2,622            $3,038            $2,027              $900              $630       $2,647         $393         $102          $75          $75          $75
+Total Revenue                                           $65,057           $63,996           $79,367           $75,802           $75,494      $99,711      $99,430     $118,472     $121,624     $127,152     $113,848
+
+Expenditures
+   Water Board State Operations                         $67,651            $72,977           $80,597           $74,079           $72,693    $101,546     $100,480     $107,433     $114,868     $118,856      $118,856
+   Local Assistance4                                                                                                                                                    $1,610       $1,800       $1,800        $1,800
+   Other State Operations5                                   $496              $319              $305              $313              $728       $623         $841        $813         $419         $543          $543
+   Marijuana (Cannabis)6                                                                                                                                                             $1,800
+   Water Recycling 6                                                                                                                                         $262         $331        $406          $408         $408
+   Regional Water Planning6                                                                                                                                                           $501          $503         $503
+   Drinking Water 6                                                                                                                                                                                 $498         $498
+   Cal/EPA7                                                                                                                                                                           $1,500
+Total Expenditures                                      $68,147           $73,296           $80,902           $74,392           $73,421     $102,169     $101,583     $110,187     $121,294     $122,608     $122,608
+                                     8
+   Non-Fee Expenditure Adj                                                                                                                                  ($262)       ($331)      ($4,207)     ($1,409)     ($1,409)
+Total Fee Program Expenditures                          $68,147           $73,296           $80,902           $74,392           $73,421     $102,169     $101,321     $109,856     $117,087     $121,199     $121,199
+
+
+Gain/(Loss)                                              ($3,090)          ($9,300)          ($1,535)           $1,410             $2,073     ($2,458)     ($1,891)      $8,616       $4,537       $5,953      ($7,351)
+
+
+ENDING BALANCE                                          $17,288             $9,795            $8,204            $6,604           $10,774       $6,403       $3,799       $8,531     $12,839      $19,429        $6,125
+
+
+                               Fund Reserve                 25.4%             13.4%             10.1%               8.9%            14.7%        6.3%         3.7%         7.7%        10.6%        15.8%            5.0%
+
+Footnotes:
+1
+  Most adjustments represent unspent contract dollars that revert to the Fund.
+2
+  Restricted revenue is revenue received from fines and penalties that must be expended on cleanup and abatement activities.
+3
+  Other revenue includes fines and penalties, interest from the state’s pooled money investment fund, and escheat from unclaimed checks.
+4
+  Local Assistance for Beach Monitoring
+5
+  Other state operations includes appropriations for Cal/EPA, FI$CAL, and the State Controller’s Office.
+6
+  Legislative Augmentation. Funded by revenue received from fines and penatlies.
+7
+  Cal/EPA expenditure for Environmental Justice grants. No impact to fee programs.
+8
+  Total budgeted expenditures that do not impact fees.
+
+
+
+
+       Water Quality Fees Stakeholder Meeting - August 7, 2015                                                                                                                                        Attachment 1
+                                          Waste Discharge Permit Fund
+                                      FY 2014-15 Revenue and Expenditures
+                                                     ($000)
+
+
+                                         Budgeted             Projected              Projected         Projected
+      Program                          Expenditures1        Expenditures1            Revenue          Over/(Under)
+      NPDES                                     $29,627              $30,607               $29,900            ($707)
+      Stormwater                                $29,560              $25,045               $33,294           $8,249
+      WDR                                       $27,587              $28,924               $27,375          ($1,550)
+      Land Disposal                            $15,149               $10,511               $15,137           $4,626
+      401 Cert                                   $7,102                $9,132                $6,509         ($2,623)
+      CAF                                        $4,607                $4,536                $4,467            ($69)
+      ILRP                                       $4,312                $6,113                $4,639         ($1,474)
+                              Total           $117,945              $114,868              $121,320           $6,452
+      1
+          Includes redirected expenditures for SWAMP/GAMA, Enforcement, Fee Unit and pro rata.
+
+
+
+
+Water Quality Fees Stakeholder Meeting - August 7, 2015                                                       Attachment 2
+                                                                          WDPF Budget Cost Drivers
+                                                                             FY 2015-16 ($000)
+
+
+           A                   B               C                  D                E             F           G            H                I               J                  K
+                                                                                                                                        Revenue                        Adjusted
+                                                                                                                                                        Adjusted
+                           FY 14-15                                               BCP &                   Revenue                      Reduction                       Average
+                                          Staff Cost       Resource                           FY 15-16                 Revenue                           Total
+WDPF Program                 Base                                               Program                   Forecast                       for 5%                        Program
+                                         Adjustments      Reallocation                         Budget                 Adjustment                        Revenue
+                            Budget                                             Adjustments                FY 15-16                        Fund                         Percent
+                                                                                                                                                        FY 15-16
+                                                                                                                                        Reserve                        Change
+NPDES                         $29,626              $377               ($650)             $0     $29,353     $29,708           ($355)                      $29,353                 -1.2%
+Storm Water                   $29,559              $444               ($520)           $381     $29,864     $35,541       ($5,677)        ($4,408)        $25,456             -28.4%
+WDR                           $26,887           $1,063                $910             $828     $29,689     $29,457           $232             ($232)     $29,457                 0.0%
+LD - No Tipping Fee           $11,058              $187               ($260)             $0     $10,985     $11,291           ($306)      ($1,857)         $9,129             -19.2%
+LD - Tipping Fee               $3,707               $63               ($130)             $0      $3,640      $3,726            ($87)           ($615)      $3,025             -18.8%
+401 Cert                       $7,106              $208                                  $0      $7,313      $7,313              $0                        $7,313                 0.0%
+CAF                            $4,490               $32               $130               $0      $4,652      $4,652              $0                        $4,652                 0.0%
+ILRP                           $4,312              $327               $520               $0      $5,159      $5,159              $0                        $5,159                 0.0%
+TOTAL                        $116,745           $2,702                   $0          $1,209    $120,656    $126,848       ($6,192)        ($7,112)       $113,544                 -5.6%
+
+
+FY 15-16 Primary Expense Changes:       Change Amount:
+Pro Rata/Health Care/Retirement              $2,532,000
+Oil & Gas Wastewater Disposal                  $828,000
+BCP Storm Water Resource Planning              $381,000
+FL3 Fac Ops                                    $169,920
+                                             $3,910,920
+
+
+
+
+        Water Quality Fees Stakeholder Meeting - August 7, 2015                                                                                                Attachment 3
+                                                             Waste Discharge Permit Fund
+                                                          FY 2014-15 Expenditures by Program
+
+
+                                                                                                 Projected Expenditures
+                                                                                   Temp                                         Other/
+  Task             Description            PY's         Labor     Benefits          Help   Overtime    Op Exp     Contracts     Pro Rata      Indirect        Total
+ 100/107   401 Cert Program               25.4    $1,992,537    $920,309      $53,908     $675        $0         $10,834       $0           $2,588,458    $5,566,721
+ 102       NPDES                          71.5    $6,655,435    $2,973,084    $12,223     $49         $233,334   $228,092      0            $8,387,401    $18,489,617
+ 105       Storm Water                    62.0    $5,415,241    $2,443,022    $104,277    $22         $0         $246,161      $0           $6,940,024    $15,148,748
+ 126       WDR/Non-Chapter 15             66.5    $6,206,845    $2,752,490    $25,088     $1,369      $233,333   $787,609      $8,889       $7,820,846    $17,836,469
+           CA Dept of Justice
+ 127                                      0.0     $0            $0            $0          $0          $0         $600,000      $0           $0            $600,000
+           - Legal Services
+ 128       Ag Waivers - ILRP              18.4    $1,521,878    $677,215      $0          $21         $0         $134,652      $0           $1,913,834    $4,247,600
+ 130       Fee Unit                       5.2     $230,423      $155,973      $109,164    $0          $0         $245,455      $3,216,713   $431,350      $4,389,077
+ 131       Land Disposal                  23.8    $2,353,910    $1,035,173    $13,533     $884        -$949      $25,700       $0           $2,954,860    $6,383,111
+
+ 141       Statewide Enforcement          17.0    $1,491,687    $680,801      $15,556     $0          $0         $16,364       $0           $1,901,631    $4,106,040
+
+ 151       Trend Monitoring (GAMA)        4.2     $392,483      $163,735      $0          $0          $0         $3,092,506    $0           $485,734      $4,134,458
+           Ambient Monitoring
+ 156/159                                  12.9    $1,045,965    $468,229      $16,671     $0          $0         $3,930,735    $1,435       $1,345,167    $6,808,201
+           (SWAMP)
+ 191       Confined Animal Facilities     10.4    $947,581      $448,851      $268        $0          $0         $8,148        $0           $1,214,409    $2,619,257
+ 401       WQ Control Planning            81.1    $6,795,947    $3,095,091    $66,757     $0          $0         $2,068,191    $0           $8,720,807    $20,746,793
+
+ 412/553   Quality Assurance / CIWQS      1.5     $216,493      $85,982       $0          $0          $0         $1,032,797    $616,762     $262,402      $2,214,436
+
+                                  Total   399.8   $35,266,425   $15,899,956   $417,445    $3,020      $465,718   $12,427,243   $3,843,798   $44,966,924   $113,290,529
+
+
+
+
+Water Quality Fees Stakeholder Meeting – August 7, 2015                                                                                                   Attachment 4
+                                                          Waste Discharge Permit Fund
+                                                         FY 2014-15 Staffing by Program
+ 100 &                                                                       105                                    Job Classification               PY's
+  107                               Job Classification               PY's                              Assistant Chief Counsel                        0.3
+                       Assistant Chief Counsel                        0.1                              Attorney                                       0.9
+                       Associate Governmental Program Analyst        0.03                              Attorney III                                   1.1
+                       Attorney                                       0.1                              Attorney IV                                   0.05
+                       Attorney III                                   0.8                              Environmental Geologist                        5.5
+                       Attorney IV                                   0.02                              Environmental Geologist - Senior               2.1
+                       Environmental Geologist                        2.5                              Environmental Scientist                       14.8
+                       Environmental Geologist - Senior               0.5                              Environmental Scientist - Senior               4.0
+
+
+                                                                                  Storm Water
+
+   401 Cert Program
+                       Environmental Geologist - Supervising         0.01                              Environmental Scientist - Senior Spec          1.7
+                       Environmental Program Manager I               0.004                             Executive                                      0.1
+                       Environmental Scientist                       13.8                              Information Systems Analyst - Associate       0.02
+                       Environmental Scientist - Senior               1.4                              Office Technician                              0.8
+                       Legal Secretary                               0.04                              Sanitary Engineering Associate                 2.0
+                       Legal Support Supervisor I                     0.2                              Scientific Aid                                 0.9
+                       Sanitary Engineering Associate                 0.3                              Staff Services Analyst                         0.4
+                       Scientific Aid                                 0.1                              Water Resource Control Engineer               21.4
+                       Staff Services Analyst                        0.004                             Water Resource Control Engineer - Senior       5.1
+                       Water Resource Control Engineer                3.9                              Water Resource Control Engineer - Supv         0.8
+                       Water Resource Control Engineer - Senior       1.7                                                              Total PY's    62.0
+                       Water Resource Control Engineer - Supv         0.1
+                                                        Total PY's   25.4    126                                    Job Classification               PY's
+                                                                                                       Assistant Chief Counsel                        0.4
+  102                               Job Classification               PY's                              Associate Governmental Program Analyst         0.5
+                       Assistant Chief Counsel                        0.3                              Attorney                                       0.7
+                       Associate Governmental Program Analyst         0.1                              Attorney III                                   2.1
+                       Attorney                                       0.8                              Attorney IV                                    0.2
+                       Attorney III                                   1.3                              Environmental Geologist                       11.7
+                       Attorney IV                                    0.2                              Environmental Geologist - Senior               4.0
+
+
+
+
+                                                                                  WDR/Non-Chapter 15
+                       Environmental Geologist                        3.7                              Environmental Geologist - Supervising          0.6
+                       Environmental Geologist - Senior               0.6                              Environmental Scientist                        6.1
+                       Environmental Scientist                        1.6                              Environmental Scientist - Senior               0.2
+                       Environmental Scientist - Senior               1.7                              Executive                                      0.1
+                       Executive                                     0.05                              Information Systems Analyst - Associate        2.5
+                       Information System Technician                  1.0
+   NPDES
+                                                                                                       Legal Secretary                               0.002
+                       Information System Technician - Assistant      0.8                              Legal Support Supervisor I                    0.005
+                       Information Systems Analyst - Associate        0.8                              Office Technician                              0.8
+                       Information Systems Analyst - Senior           0.8                              Sanitary Engineering Associate                 2.8
+                       Information Systems Analyst - Staff            0.8                              Staff Services Analyst                         0.9
+                       Sanitary Engineer Tech                         0.8                              Student Assistant                              0.2
+                       Sanitary Engineering Associate                 3.2                              Water Resource Control Engineer               27.4
+                       Staff Services Analyst                         0.1                              Water Resource Control Engineer - Senior       5.0
+                       Student Assistant                              0.2                              Water Resource Control Engineer - Supv         0.4
+                       Water Resource Control Engineer               43.6                                                               Total PY's   66.5
+                       Water Resource Control Engineer - Senior       8.8
+                       Water Resource Control Engineer - Supv         0.2
+                                                                             156 &
+                                                        Total PY's   71.5     159                                   Job Classification               PY's
+                                                                                                       Environmental Geologist                        2.2
+  128                             Job Classification                 PY's                              Environmental Geologist - Senior              0.05
+                       Assistant Chief Counsel                       0.01                              Environmental Program Manager I                0.8
+
+                                                                             Ambient Monitoring
+                       Environmental Geologist                        4.3                              Environmental Scientist                        3.9
+
+
+
+
+   Ag Waivers - ILRP
+                       Environmental Geologist - Senior               1.1                              Environmental Scientist - Senior               1.4
+                       Environmental Scientist                        7.2                              Environmental Scientist - Senior Spec          4.1
+                       Environmental Scientist - Senior               1.9                              Scientific Aid                                 0.1
+
+
+                                                                                 (SWAMP)
+                       Environmental Scientist - Senior Spec          0.4                              Student Assistant                             0.05
+                       Sanitary Engineering Associate                 0.3                              Water Resource Control Engineer                0.1
+                       Water Resource Control Engineer                3.1                              Water Resource Control Engineer - Senior       0.2
+                       Water Resource Control Engineer - Senior      0.04                              Water Resource Control Engineer - Supv        0.004
+                                                        Total PY's   18.4                                                               Total PY's   12.9
+
+
+
+
+Water Quality Fees Stakeholder Meeting – August 7, 2015                                                                                       Attachment 5
+                                                              Waste Discharge Permit Fund
+                                                             FY 2014-15 Staffing by Program
+  131                                   Job Classification               PY's     191                                 Job Classification                  PY's
+                           Assistant Chief Counsel                       0.02                               Environmental Geologist                        3.8
+
+                                                                                  Confined Animal
+                           Associate Governmental Program Analyst          0.6                              Environmental Geologist - Senior               0.8
+                           Attorney                                      0.002                              Environmental Geologist - Supervising          0.2
+                           Attorney III                                    0.3                              Environmental Scientist                        3.0
+
+
+                                                                                     Facilities
+                           Attorney IV                                   0.02                               Water Resource Control Engineer                1.7
+                           Environmental Geologist                         9.7                              Water Resource Control Engineer - Senior       0.9
+
+
+
+   Land Disposal
+                           Environmental Geologist - Senior                4.7                                                             Total PY's     10.4
+                           Environmental Geologist - Supervising           0.2
+                           Environmental Scientist                         1.4
+                                                                                  401                                    Job Classification               PY's
+                           Information Systems Analyst - Associate       0.03
+                                                                                                            Assistant Chief Counsel                        0.2
+                           Sanitary Engineering Associate                  0.1
+                                                                                                            Associate Governmental Program Analyst         1.3
+                           Staff Services Analyst                         0.04
+                                                                                                            Attorney                                       0.6
+                           Water Resource Control Engineer                 6.4
+                                                                                                            Attorney III                                   2.3
+                           Water Resource Control Engineer - Senior        0.1
+                                                                                                            Attorney IV                                    0.1
+                           Water Resource Control Engineer - Supv          0.2                              Environmental Geologist                        5.5
+                                                           Total PY's     23.8                              Environmental Geologist - Senior               2.9
+                                                                                                            Environmental Geologist - Supervising          0.9
+
+
+
+
+                                                                                      WQ Control Planning
+  130                                  Job Classification                PY's                               Environmental Program Manager I                1.2
+                           Accounting Officer - Specialist               0.01                               Environmental Program Manager II               0.4
+                           Associate Governmental Program Analyst         1.8                               Environmental Scientist                       26.5
+
+
+   Fee Unit
+                           Management Services Technician                 0.8                               Environmental Scientist - Senior               5.8
+                           Research Program Specialist I                  0.9                               Environmental Scientist - Senior Spec          5.7
+                           Staff Services Manager I                       0.9                               Executive                                     0.04
+                           Staff Services Manager II                      0.8                               Information System Technician                  0.4
+                                                           Total PY's     5.2                               Information Systems Analyst - Staff            0.9
+                                                                                                            Office Technician                              1.4
+                                                                                                            Sanitary Engineering Associate                 0.8
+  141                                   Job Classification                PY's
+                                                                                                            Scientific Aid                                 0.2
+                           Assistant Chief Counsel                         0.1
+                                                                                                            Staff Services Analyst                         0.5
+                           Attorney                                        0.1
+                                                                                                            Water Resource Control Engineer               18.3
+                           Attorney III                                    0.6
+                           Attorney IV                                     0.1                              Water Resource Control Engineer - Senior       5.3
+                                                                                                                                             Total PY's   81.1
+
+
+
+
+   Statewide Enforcement
+                           Environmental Geologist                         0.5
+                           Environmental Geologist - Senior                0.8
+                           Environmental Geologist - Supervising           0.6    151                                    Job Classification                PY's
+                           Environmental Program Manager I                 0.1                              Associate Governmental Program Analyst          0.4
+                           Environmental Scientist                         4.3                              Attorney III                                  0.0005
+
+                                                                                  Trend Monitoring
+                           Environmental Scientist - Senior                1.9                              Environmental Geologist                         3.0
+                           Executive                                     0.0005                             Environmental Geologist - Senior                0.4
+                           Sanitary Engineering Associate                  0.3                              Environmental Geologist - Supervising           0.3
+                           Scientific Aid                                  0.1                              Office Technician                              0.01
+
+                                                                                      (GAMA)
+                           Staff Services Analyst                          0.6                              Scientific Aid                                 0.01
+                           Water Resource Control Engineer                 5.1                              Water Resource Control Engineer -
+                           Water Resource Control Engineer - Senior        1.9                              Principal                                      0.1
+                                                            Total PY's    17.0                                                              Total PY's     4.2
+
+  412 &
+   553                               Job Classification                   PY's
+                            Environmental Scientist - Senior Spec          0.8
+   Quality
+                            Water Resource Control Engineer -
+ Assurance                  Senior                                        0.7
+
+  / CIWQS                                                  Total PY’s     1.5
+
+
+
+
+Water Quality Fees Stakeholder Meeting – August 7, 2015                                                                                            Attachment 5
+

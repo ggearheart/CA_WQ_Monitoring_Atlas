@@ -1,0 +1,485 @@
+ENVIRONMENTAL PROTECTION                                                                                                    EP        1
+
+
+
+                                3940       State Water Resources Control Board
+
+FUND CONDITION STATEMENTS
+                                                                                        2014-15*        2015-16*       2016-17*
+
+         0025 Leaking Underground Storage Tank Cost Recovery Fund S
+ BEGINNING BALANCE                                                                             $99            $96            $96
+  Prior Year Adjustments                                                                           -3              -              -
+ Adjusted Beginning Balance                                                                    $96            $96            $96
+ Total Resources                                                                               $96            $96            $96
+ FUND BALANCE                                                                                  $96            $96            $96
+  Reserve for economic uncertainties                                                            96             96             96
+                                                                          S
+               0129 Water Device Certification Special Account
+ BEGINNING BALANCE                                                                            $930          $1,007          $775
+ Adjusted Beginning Balance                                                                   $930          $1,007          $775
+ REVENUES, TRANSFERS, AND OTHER ADJUSTMENTS
+  Revenues:
+   4129400 Other Regulatory Licenses and Permits                                               210            190            190
+   4163000 Investment Income - Surplus Money Investments                                           2               2              2
+ Total Revenues, Transfers, and Other Adjustments                                             $212           $192           $192
+ Total Resources                                                                            $1,142          $1,199          $967
+ EXPENDITURE AND EXPENDITURE ADJUSTMENTS
+  Expenditures:
+    3940 State Water Resources Control Board (State Operations)                                135            418            404
+    8880 Financial Information System for California (State Operations)                             -              1              -
+    9900 Statewide General Administrative Expenditures (Pro Rata) (State Operations)                -              5              -
+ Total Expenditures and Expenditure Adjustments                                               $135           $424           $404
+ FUND BALANCE                                                                               $1,007           $775           $563
+  Reserve for economic uncertainties                                                         1,007            775            563
+                                                                              S
+              0179 Environmental Laboratory Improvement Fund
+ BEGINNING BALANCE                                                                          $1,362           $162             $4
+  Prior Year Adjustments                                                                      -640                 -              -
+ Adjusted Beginning Balance                                                                   $722           $162             $4
+ REVENUES, TRANSFERS, AND OTHER ADJUSTMENTS
+  Revenues:
+   4129200 Other Regulatory Fees                                                             1,708           2,778          3,465
+   4163000 Investment Income - Surplus Money Investments                                           2               2              2
+ Total Revenues, Transfers, and Other Adjustments                                           $1,710          $2,780         $3,467
+ Total Resources                                                                            $2,432          $2,942         $3,471
+ EXPENDITURE AND EXPENDITURE ADJUSTMENTS
+  Expenditures:
+    3940 State Water Resources Control Board (State Operations)                              2,267           2,933          3,347
+    8880 Financial Information System for California (State Operations)                            3               5              4
+ Total Expenditures and Expenditure Adjustments                                             $2,270          $2,938         $3,351
+ FUND BALANCE                                                                                 $162             $4           $120
+  Reserve for economic uncertainties                                                           162                 4         120
+                                                                 S
+                           0193 Waste Discharge Permit Fund
+ BEGINNING BALANCE                                                                         $13,216         $20,327         $9,296
+  Prior Year Adjustments                                                                       907                 -              -
+ Adjusted Beginning Balance                                                                $14,123         $20,327         $9,296
+ REVENUES, TRANSFERS, AND OTHER ADJUSTMENTS
+
+
+
+* Dollars in thousands, except in Salary Range. Numbers may not add or match to other statements due to rounding of budget details.
+EP    2                                                                                             ENVIRONMENTAL PROTECTION
+
+
+
+                                  3940       State Water Resources Control Board
+
+                                                                                         2014-15*        2015-16*       2016-17*
+  Revenues:
+   4129200 Other Regulatory Fees                                                            123,712         113,544        125,000
+     4134500 Local Agencies - Cost Recoveries                                                  100             100            100
+     4143500 Miscellaneous Services to the Public                                                   4               4              4
+     4163000 Investment Income - Surplus Money Investments                                     121             121            121
+     4171400 Escheat - Unclaimed Checks, Warrants, Bonds, and Coupons                           16              16             16
+     4172500 Miscellaneous Revenue                                                                  5               5              5
+     4173000 Penalty Assessments - Other                                                      1,331           1,331          1,331
+ Total Revenues, Transfers, and Other Adjustments                                         $125,289        $115,121       $126,577
+ Total Resources                                                                          $139,412        $135,448       $135,873
+ EXPENDITURE AND EXPENDITURE ADJUSTMENTS
+  Expenditures:
+    0555 Secretary for Environmental Protection (State Operations)                             739             340            704
+      3600 Department of Fish and Wildlife (State Operations)                                  501             506            558
+      3940 State Water Resources Control Board (State Operations)                           115,673         122,886        125,023
+      3940 State Water Resources Control Board (Local Assistance)                             1,700           1,800          1,800
+      3970 Department of Resources Recycling and Recovery (State Operations)                   384             408            408
+      8880 Financial Information System for California (State Operations)                       88             212            152
+ Total Expenditures and Expenditure Adjustments                                           $119,085        $126,152       $128,645
+ FUND BALANCE                                                                               $20,327          $9,296         $7,228
+  Reserve for economic uncertainties                                                         20,327           9,296          7,228
+
+                 0225 Environmental Protection Trust Fund S
+ BEGINNING BALANCE                                                                            $148            $145           $145
+  Prior Year Adjustments                                                                            -3              -              -
+ Adjusted Beginning Balance                                                                   $145            $145           $145
+ Total Resources                                                                              $145            $145           $145
+ FUND BALANCE                                                                                 $145            $145           $145
+  Reserve for economic uncertainties                                                           145             145            145
+                                                                             S
+          0247 Drinking Water Operator Certification Special Account
+ BEGINNING BALANCE                                                                           $3,382          $3,776         $3,423
+  Prior Year Adjustments                                                                       138                  -              -
+ Adjusted Beginning Balance                                                                  $3,520          $3,776         $3,423
+ REVENUES, TRANSFERS, AND OTHER ADJUSTMENTS
+  Revenues:
+   4129400 Other Regulatory Licenses and Permits                                              1,695           1,700          1,700
+     4163000 Investment Income - Surplus Money Investments                                      10                  9              9
+  Transfers and Other Adjustments
+   Loan Repayment from General Fund (0001) to Drinking Water Operator Certification                  -              -        1,600
+   Special Account (0247) per BA Item 4265-011-0247, BA of 2008, as amended by Item
+   4265-402, BA of 2010, Item 4265-402, BA of 2012, Item 4265-402, BA of 2013.
+ Total Revenues, Transfers, and Other Adjustments                                            $1,705          $1,709         $3,309
+ Total Resources                                                                             $5,225          $5,485         $6,732
+ EXPENDITURE AND EXPENDITURE ADJUSTMENTS
+  Expenditures:
+    3940 State Water Resources Control Board (State Operations)                               1,448           2,055          1,752
+      8880 Financial Information System for California (State Operations)                           1               4              3
+      9900 Statewide General Administrative Expenditures (Pro Rata) (State Operations)               -              3              -
+ Total Expenditures and Expenditure Adjustments                                              $1,449          $2,062         $1,755
+
+
+* Dollars in thousands, except in Salary Range. Numbers may not add or match to other statements due to rounding of budget details.
+ENVIRONMENTAL PROTECTION                                                                                                    EP        3
+
+
+
+                                3940       State Water Resources Control Board
+
+                                                                                        2014-15*        2015-16*       2016-17*
+ FUND BALANCE                                                                               $3,776          $3,423         $4,977
+  Reserve for economic uncertainties                                                         3,776           3,423          4,977
+                                                                S
+                           0306 Safe Drinking Water Account
+ BEGINNING BALANCE                                                                          $6,708          $6,803         $5,924
+  Prior Year Adjustments                                                                       263                 -              -
+ Adjusted Beginning Balance                                                                 $6,971          $6,803         $5,924
+ REVENUES, TRANSFERS, AND OTHER ADJUSTMENTS
+  Revenues:
+   4129400 Other Regulatory Licenses and Permits                                            14,414          15,937         21,900
+   4163000 Investment Income - Surplus Money Investments                                           9               -              -
+   4173000 Penalty Assessments - Other                                                             3               -              -
+ Total Revenues, Transfers, and Other Adjustments                                          $14,426         $15,937        $21,900
+ Total Resources                                                                           $21,397         $22,740        $27,824
+ EXPENDITURE AND EXPENDITURE ADJUSTMENTS
+  Expenditures:
+    3940 State Water Resources Control Board (State Operations)                             14,583          16,778         21,031
+    8880 Financial Information System for California (State Operations)                         11             28             19
+    9900 Statewide General Administrative Expenditures (Pro Rata) (State Operations)                -          10                 -
+ Total Expenditures and Expenditure Adjustments                                            $14,594         $16,816        $21,050
+ FUND BALANCE                                                                               $6,803          $5,924         $6,774
+  Reserve for economic uncertainties                                                         6,803           5,924          6,774
+
+               0436 Underground Storage Tank Tester Account S
+ BEGINNING BALANCE                                                                             $96            $51            $10
+  Prior Year Adjustments                                                                           -2              -              -
+ Adjusted Beginning Balance                                                                    $94            $51            $10
+ REVENUES, TRANSFERS, AND OTHER ADJUSTMENTS
+  Revenues:
+   4129400 Other Regulatory Licenses and Permits                                                20             23             21
+ Total Revenues, Transfers, and Other Adjustments                                              $20            $23            $21
+ Total Resources                                                                              $114            $74            $31
+ EXPENDITURE AND EXPENDITURE ADJUSTMENTS
+  Expenditures:
+    3940 State Water Resources Control Board (State Operations)                                 63             64             28
+ Total Expenditures and Expenditure Adjustments                                                $63            $64            $28
+ FUND BALANCE                                                                                  $51            $10             $3
+  Reserve for economic uncertainties                                                            51             10                 3
+                                                                          S
+               0439 Underground Storage Tank Cleanup Fund
+ BEGINNING BALANCE                                                                        $322,382       $397,139       $258,090
+  Prior Year Adjustments                                                                     6,716                 -              -
+ Adjusted Beginning Balance                                                               $329,098       $397,139       $258,090
+ REVENUES, TRANSFERS, AND OTHER ADJUSTMENTS
+  Revenues:
+   4129200 Other Regulatory Fees                                                           262,852         289,000        289,000
+   4163000 Investment Income - Surplus Money Investments                                       791            468            468
+   4170700 Civil and Criminal Violation Assessment                                           5,026           1,581          1,581
+   4171000 Cost Recoveries - Delinquent Receivables                                            117            117            117
+   4171400 Escheat - Unclaimed Checks, Warrants, Bonds, and Coupons                                9           14             14
+  Transfers and Other Adjustments
+
+
+* Dollars in thousands, except in Salary Range. Numbers may not add or match to other statements due to rounding of budget details.
+EP   4                                                                                              ENVIRONMENTAL PROTECTION
+
+
+
+                                 3940       State Water Resources Control Board
+
+                                                                                         2014-15*        2015-16*       2016-17*
+   Revenue transfer from Underground Storage Tank Cleanup Fund (0439) to Expedited                   -     -100,000                -
+   Claim Account (3262) per Health and Safety Code Section 25299.50.7(b)
+   Transfer from Underground Storage Tank Cleanup Fund (0439) to Site Cleanup                        -      -24,688        -19,750
+   Subaccount (3264) per Health and Safety Code Section 25299.51 (m)
+ Total Revenues, Transfers, and Other Adjustments                                         $268,795        $166,493       $271,430
+ Total Resources                                                                          $597,893        $563,631       $529,520
+ EXPENDITURE AND EXPENDITURE ADJUSTMENTS
+  Expenditures:
+    0555 Secretary for Environmental Protection (State Operations)                             906             948           1,336
+     0860 State Board of Equalization (State Operations)                                      3,280           3,705          3,748
+     3940 State Water Resources Control Board (State Operations)                            196,333         275,876        273,824
+     3940 State Water Resources Control Board (Local Assistance)                                     -       24,581         19,750
+     8880 Financial Information System for California (State Operations)                       235             431            353
+ Total Expenditures and Expenditure Adjustments                                           $200,754        $305,541       $299,011
+ FUND BALANCE                                                                             $397,139        $258,090       $230,509
+  Reserve for economic uncertainties                                                        397,139         258,090        230,509
+                                                                   S
+                         0475 Underground Storage Tank Fund
+ BEGINNING BALANCE                                                                            $111            $108           $108
+  Prior Year Adjustments                                                                            -3              -              -
+ Adjusted Beginning Balance                                                                   $108            $108           $108
+ Total Resources                                                                              $108            $108           $108
+ FUND BALANCE                                                                                 $108            $108           $108
+  Reserve for economic uncertainties                                                           108             108            108
+
+                              0625 Administration Account F
+ BEGINNING BALANCE                                                                                   -              -              -
+  Prior Year Adjustments                                                                      -$313                 -              -
+ Adjusted Beginning Balance                                                                   -$313                 -              -
+ REVENUES, TRANSFERS, AND OTHER ADJUSTMENTS
+  Transfers and Other Adjustments
+   Revenue Transfer from the Federal Trust Fund (0890) to the Administration Account          3,345          $4,206         $4,206
+   (0625) per Government Code 16346
+ Total Revenues, Transfers, and Other Adjustments                                            $3,345          $4,206         $4,206
+ Total Resources                                                                             $3,032          $4,206         $4,206
+ EXPENDITURE AND EXPENDITURE ADJUSTMENTS
+  Expenditures:
+    3940 State Water Resources Control Board (State Operations)                               3,032           4,206          4,206
+ Total Expenditures and Expenditure Adjustments                                              $3,032          $4,206         $4,206
+ FUND BALANCE                                                                                        -              -              -
+                                                                    F
+                        0626 Water System Reliability Account
+ BEGINNING BALANCE                                                                                   -              -              -
+  Prior Year Adjustments                                                                      -$347                 -              -
+ Adjusted Beginning Balance                                                                   -$347                 -              -
+ REVENUES, TRANSFERS, AND OTHER ADJUSTMENTS
+  Transfers and Other Adjustments
+   Revenue Transfer from the Federal Trust Fund (0890) to the Water System Reliability        7,897          $8,138         $8,138
+   Account (0626) per Government Code 16346
+ Total Revenues, Transfers, and Other Adjustments                                            $7,897          $8,138         $8,138
+ Total Resources                                                                             $7,550          $8,138         $8,138
+
+
+
+* Dollars in thousands, except in Salary Range. Numbers may not add or match to other statements due to rounding of budget details.
+ENVIRONMENTAL PROTECTION                                                                                                   EP        5
+
+
+
+                                3940       State Water Resources Control Board
+
+                                                                                        2014-15*       2015-16*       2016-17*
+ EXPENDITURE AND EXPENDITURE ADJUSTMENTS
+  Expenditures:
+    3940 State Water Resources Control Board (State Operations)                              2,023          2,610          2,610
+    3940 State Water Resources Control Board (Local Assistance)                              5,527          5,528          5,528
+ Total Expenditures and Expenditure Adjustments                                             $7,550         $8,138         $8,138
+ FUND BALANCE                                                                                      -              -              -
+
+              0628 Small System Technical Assistance Account F
+ BEGINNING BALANCE                                                                                 -              -              -
+  Prior Year Adjustments                                                                     -$955                -              -
+ Adjusted Beginning Balance                                                                  -$955                -              -
+ REVENUES, TRANSFERS, AND OTHER ADJUSTMENTS
+  Transfers and Other Adjustments
+   Revenue Transfer from the Federal Trust Fund (0890) to the Small System Technical         1,578         $1,662         $2,202
+   Assistance Account (0628) per Government Code 16346
+ Total Revenues, Transfers, and Other Adjustments                                           $1,578         $1,662         $2,202
+ Total Resources                                                                              $623         $1,662         $2,202
+ EXPENDITURE AND EXPENDITURE ADJUSTMENTS
+  Expenditures:
+    3940 State Water Resources Control Board (State Operations)                                623          1,662          1,802
+    3940 State Water Resources Control Board (Local Assistance)                                    -              -         400
+ Total Expenditures and Expenditure Adjustments                                               $623         $1,662         $2,202
+ FUND BALANCE                                                                                      -              -              -
+
+                               3058 Water Rights Fund S
+ BEGINNING BALANCE                                                                          $3,544         $4,412         $2,054
+  Prior Year Adjustments                                                                       843                -              -
+ Adjusted Beginning Balance                                                                 $4,387         $4,412         $2,054
+ REVENUES, TRANSFERS, AND OTHER ADJUSTMENTS
+  Revenues:
+   4129200 Other Regulatory Fees                                                            16,676         17,996         19,951
+   4163000 Investment Income - Surplus Money Investments                                        20            20             20
+   4171000 Cost Recoveries - Delinquent Receivables                                                4              4              4
+   4171400 Escheat - Unclaimed Checks, Warrants, Bonds, and Coupons                                1              1              1
+   4173000 Penalty Assessments - Other                                                          39            39             39
+ Total Revenues, Transfers, and Other Adjustments                                          $16,740        $18,060        $20,015
+ Total Resources                                                                           $21,127        $22,472        $22,069
+ EXPENDITURE AND EXPENDITURE ADJUSTMENTS
+  Expenditures:
+    0555 Secretary for Environmental Protection (State Operations)                              37            38             38
+    0860 State Board of Equalization (State Operations)                                        407           516            522
+    3940 State Water Resources Control Board (State Operations)                             16,257         19,834         19,082
+    8880 Financial Information System for California (State Operations)                         14            30             22
+ Total Expenditures and Expenditure Adjustments                                            $16,715        $20,418        $19,664
+ FUND BALANCE                                                                               $4,412         $2,054         $2,405
+  Reserve for economic uncertainties                                                         4,412          2,054          2,405
+
+     3134 School District Account, Underground Storage Tank Cleanup Fund S
+ BEGINNING BALANCE                                                                          $4,195         $3,232          $197
+ Adjusted Beginning Balance                                                                 $4,195         $3,232          $197
+ REVENUES, TRANSFERS, AND OTHER ADJUSTMENTS
+
+
+* Dollars in thousands, except in Salary Range. Numbers may not add or match to other statements due to rounding of budget details.
+EP    6                                                                                            ENVIRONMENTAL PROTECTION
+
+
+
+                                3940      State Water Resources Control Board
+
+                                                                                        2014-15*       2015-16*       2016-17*
+  Revenues:
+   4163000 Investment Income - Surplus Money Investments                                        26            26             32
+ Total Revenues, Transfers, and Other Adjustments                                              $26           $26            $32
+ Total Resources                                                                            $4,221         $3,258          $228
+ EXPENDITURE AND EXPENDITURE ADJUSTMENTS
+  Expenditures:
+    3940 State Water Resources Control Board (Local Assistance)                                989          3,061                -
+ Total Expenditures and Expenditure Adjustments                                               $989         $3,061                -
+ FUND BALANCE                                                                               $3,232          $197           $228
+  Reserve for economic uncertainties                                                         3,232           197            228
+
+3145 Underground Storage Tank Petroleum Contamination Orphan Site Cleanup Fund
+                                           S
+
+
+
+ BEGINNING BALANCE                                                                         $18,810        $19,089         $1,795
+  Prior Year Adjustments                                                                     1,518                -              -
+ Adjusted Beginning Balance                                                                $20,328        $19,089         $1,795
+ REVENUES, TRANSFERS, AND OTHER ADJUSTMENTS
+  Revenues:
+   4163000 Investment Income - Surplus Money Investments                                        59            58             71
+ Total Revenues, Transfers, and Other Adjustments                                              $59           $58            $71
+ Total Resources                                                                           $20,387        $19,147         $1,866
+ EXPENDITURE AND EXPENDITURE ADJUSTMENTS
+  Expenditures:
+    3940 State Water Resources Control Board (Local Assistance)                              1,298         17,352                -
+ Total Expenditures and Expenditure Adjustments                                             $1,298        $17,352                -
+ FUND BALANCE                                                                              $19,089         $1,795         $1,866
+  Reserve for economic uncertainties                                                        19,089          1,795          1,866
+                                                                                    S
+  3147 State Water Pollution Control Revolving Fund Small Community Grant Fund
+ BEGINNING BALANCE                                                                          $6,099        $12,723         $9,699
+ Adjusted Beginning Balance                                                                 $6,099        $12,723         $9,699
+ REVENUES, TRANSFERS, AND OTHER ADJUSTMENTS
+  Revenues:
+   4151000 Interest Income - Other Loans                                                        57                -              -
+     4163000 Investment Income - Surplus Money Investments                                      55            36             20
+     4172500 Miscellaneous Revenue                                                           9,497          9,000          7,900
+  Transfers and Other Adjustments
+   Loan Repayment from General Fund (0001) to State Water Pollution Control Revolving        3,000                -              -
+   Fund Small Community Grant Fund (3147) per Budget Act Item 3940-011-3147, Budget
+   Act of 2011, and by Item 3940-401, Budget Act of 2013
+   Loan Repayment from General Fund (0001) to State Water Pollution Control Revolving        1,000                -              -
+   Fund Small Community Grant Fund (3147) per Budget Act Item 3940-011-3147, Budget
+   Act of 2011, as amended by Budget Act Item 3940-402, Budget Act of 2013.
+ Total Revenues, Transfers, and Other Adjustments                                          $13,609         $9,036         $7,920
+ Total Resources                                                                           $19,708        $21,759        $17,619
+ EXPENDITURE AND EXPENDITURE ADJUSTMENTS
+  Expenditures:
+    3940 State Water Resources Control Board (Local Assistance)                              6,985         12,060          8,000
+ Total Expenditures and Expenditure Adjustments                                             $6,985        $12,060         $8,000
+ FUND BALANCE                                                                              $12,723         $9,699         $9,619
+
+
+
+* Dollars in thousands, except in Salary Range. Numbers may not add or match to other statements due to rounding of budget details.
+ENVIRONMENTAL PROTECTION                                                                                                   EP        7
+
+
+
+                                3940       State Water Resources Control Board
+
+                                                                                        2014-15*       2015-16*       2016-17*
+  Reserve for economic uncertainties                                                        12,723          9,699          9,619
+
+                3160 Wastewater Operator Certification Fund S
+ BEGINNING BALANCE                                                                          $2,071         $2,491         $2,349
+  Prior Year Adjustments                                                                           2              -              -
+ Adjusted Beginning Balance                                                                 $2,073         $2,491         $2,349
+ REVENUES, TRANSFERS, AND OTHER ADJUSTMENTS
+  Revenues:
+   4129000 Other Fees and Licenses                                                                 -          50            -200
+   4129200 Other Regulatory Fees                                                             1,268          1,250          1,500
+   4163000 Investment Income - Surplus Money Investments                                           6              5              5
+ Total Revenues, Transfers, and Other Adjustments                                           $1,274         $1,305         $1,305
+ Total Resources                                                                            $3,347         $3,796         $3,654
+ EXPENDITURE AND EXPENDITURE ADJUSTMENTS
+  Expenditures:
+    3940 State Water Resources Control Board (State Operations)                                855          1,445          1,462
+    8880 Financial Information System for California (State Operations)                            1              2              1
+ Total Expenditures and Expenditure Adjustments                                               $856         $1,447         $1,463
+ FUND BALANCE                                                                               $2,491         $2,349         $2,191
+  Reserve for economic uncertainties                                                         2,491          2,349          2,191
+                                                                                S
+     3262 Expedited Claim Account, Underground Storage Tank Cleanup Fund
+ BEGINNING BALANCE                                                                                 -              -              -
+ REVENUES, TRANSFERS, AND OTHER ADJUSTMENTS
+  Transfers and Other Adjustments
+   Revenue transfer from Underground Storage Tank Cleanup Fund (0439) to Expedited                 -      100,000                -
+   Claim Account (3262) per Health and Safety Code Section 25299.50.7(b)
+ Total Revenues, Transfers, and Other Adjustments                                                  -    $100,000                 -
+ Total Resources                                                                                   -    $100,000                 -
+ EXPENDITURE AND EXPENDITURE ADJUSTMENTS
+  Expenditures:
+    3940 State Water Resources Control Board (Local Assistance)                                    -      100,000                -
+ Total Expenditures and Expenditure Adjustments                                                    -    $100,000                 -
+ FUND BALANCE                                                                                      -              -              -
+                                                              S
+                            3264 Site Cleanup Subaccount
+ BEGINNING BALANCE                                                                                 -              -              2
+ Adjusted Beginning Balance                                                                        -              -          $2
+ REVENUES, TRANSFERS, AND OTHER ADJUSTMENTS
+  Transfers and Other Adjustments
+   Transfer from Underground Storage Tank Cleanup Fund (0439) to Site Cleanup                      -       24,688         19,750
+   Subaccount (3264) per Health and Safety Code Section 25299.51 (m)
+ Total Revenues, Transfers, and Other Adjustments                                                  -      $24,688        $19,750
+ Total Resources                                                                                   -      $24,688        $19,752
+ EXPENDITURE AND EXPENDITURE ADJUSTMENTS
+  Expenditures:
+    3940 State Water Resources Control Board (State Operations)                                    -        2,465          2,463
+    3940 State Water Resources Control Board (Local Assistance)                                    -       22,221         17,283
+    8880 Financial Information System for California (State Operations)                            -              -              3
+ Total Expenditures and Expenditure Adjustments                                                    -      $24,686        $19,749
+ FUND BALANCE                                                                                      -          $2             $3
+
+
+
+* Dollars in thousands, except in Salary Range. Numbers may not add or match to other statements due to rounding of budget details.
+EP    8                                                                                              ENVIRONMENTAL PROTECTION
+
+
+
+                                  3940       State Water Resources Control Board
+
+                                                                                          2014-15*       2015-16*       2016-17*
+  Reserve for economic uncertainties                                                                 -              2              3
+
+      7500 Public Water System, Safe Drinking Water State Revolving Fund F
+ BEGINNING BALANCE                                                                                   -              -              -
+  Prior Year Adjustments                                                                     -$2,105                -              -
+ Adjusted Beginning Balance                                                                  -$2,105                -              -
+ REVENUES, TRANSFERS, AND OTHER ADJUSTMENTS
+  Transfers and Other Adjustments
+   Revenue Transfer from the Federal Trust Fund (0890) to the Public Water System, Safe       13,970         $8,322         $8,322
+   Drinking Water State Revolving Fund (7500) per Government Code 16346
+ Total Revenues, Transfers, and Other Adjustments                                            $13,970         $8,322         $8,322
+ Total Resources                                                                             $11,865         $8,322         $8,322
+ EXPENDITURE AND EXPENDITURE ADJUSTMENTS
+  Expenditures:
+    3940 State Water Resources Control Board (State Operations)                               11,865          8,322          8,322
+ Total Expenditures and Expenditure Adjustments                                              $11,865         $8,322         $8,322
+ FUND BALANCE                                                                                        -              -              -
+
+         8026 Petroleum Underground Storage Tank Financing Account N
+ BEGINNING BALANCE                                                                           $14,837        $13,467        $16,007
+  Prior Year Adjustments                                                                        899                 -              -
+ Adjusted Beginning Balance                                                                  $15,736        $13,467        $16,007
+ REVENUES, TRANSFERS, AND OTHER ADJUSTMENTS
+  Revenues:
+   4129000 Other Fees and Licenses                                                               38             38             38
+     4151000 Interest Income - Other Loans                                                      325            350            350
+     4163000 Investment Income - Surplus Money Investments                                           -          47             47
+     4172220 Fines and Penalties - External - Private Sector                                     17             20             20
+ Total Revenues, Transfers, and Other Adjustments                                              $380           $455           $455
+ Total Resources                                                                             $16,116        $13,922        $16,462
+ EXPENDITURE AND EXPENDITURE ADJUSTMENTS
+  Expenditures:
+    3940 State Water Resources Control Board (State Operations)                                 449            722            726
+      3940 State Water Resources Control Board (Local Assistance)                              2,200         21,881         16,943
+  Expenditure Adjustments:
+    Less funding provided by Underground Storage Tank Cleanup Fund (State Operations)                -         -107           -107
+      Less funding provided by Underground Storage Tank Cleanup Fund (Local Assistance)              -      -24,581        -19,750
+ Total Expenditures and Expenditure Adjustments                                               $2,649        -$2,085        -$2,188
+ FUND BALANCE                                                                                $13,467        $16,007        $18,650
+  Reserve for economic uncertainties                                                          13,467         16,007         18,650
+
+
+
+
+* Dollars in thousands, except in Salary Range. Numbers may not add or match to other statements due to rounding of budget details.
+

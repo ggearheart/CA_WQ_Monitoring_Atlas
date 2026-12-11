@@ -1,0 +1,333 @@
+                              Water Quality Fees Stakeholder Meeting
+                                         Thursday, March 7, 2024 at 9:00 – 11:00 am
+
+                                                    Webcast and Zoom Meeting Only
+
+                                                 NO PHYSICAL MEETING LOCATION
+
+                                           Live Webcast: https://video.calepa.ca.gov
+
+                                Fee Branch Email: FeeBranch@waterboards.ca.gov
+
+
+AGENDA
+
+1. Welcome and Introductions
+
+2. FY 2022-23 Waste Discharge Permit Fund (WDPF) Review
+
+         a. Expenditures and Revenue by Program (Attachment 1)
+
+         b. Program Position Data (Attachment 2)
+
+3. WDPF Fund Condition Statement (Attachment 3)
+
+4. WDPF Budget Cost Drivers (Attachment 4)
+
+         a. Budget Change Proposals:
+
+                i. Gualala River TMDL Stipulated Settlement Agreement
+
+                ii. Information Security and Privacy Office Staffing
+
+                iii. Resource Needs to Address Impacts on Project Permitting
+
+                   Resulting from Recent Supreme Court Decisions
+
+5. WDPF Program Budget Detail (Attachment 5)
+
+6. Potential Fee Changes
+
+         a. Confined Animal Facilities
+
+         b. Water Reclamation Requirements
+
+7. Open Discussion
+
+8. Next Steps
+
+         a. June 13 Stakeholder Meeting
+                       WDPF Expenditures and Revenue by Program
+                                      FY 2022­23
+                                        ($000)
+
+
+
+                                   Expenditures                                Revenue
+                                                                                      Revenue
+                  State                                                              Percentage
+Program         Operations   Foundational   Pro Rata          Total      Revenue     by Program
+NPDES              $27,740        $11,237       $2,274         $41,252     $41,122       23%
+Stormwater         $28,006       $12,160        $2,432         $42,071     $42,698       24%
+WQC                $12,000         $4,697         $949         $17,646     $14,829        8%
+WDR                $26,148        $11,123       $2,243         $39,515     $42,824       24%
+Land Disposal       $9,094         $4,001         $778         $13,873     $15,362        9%
+CAF                 $4,400         $1,200         $350          $5,950      $6,157        3%
+Ag Waivers          $6,950         $1,601         $573          $9,125      $8,885        5%
+Cannabis            $4,700         $1,300         $367          $6,367      $5,572        3%
+TOTAL             $119,038        $47,319         $9,966      $175,799    $177,449     100%
+
+
+
+
+     Water Quality Fees Stakeholder Meeting – March 7, 2024                  Attachment 1
+                                          Waste Discharge Permit Fund (WDPF)
+                                      Total Positions by Program and Classification
+                                                        FY 2022­23
+
+
+
+                  NPDES Wastewater                                                     Ag Lands
+Classification                                   # of PYs       Classification                                  # of PYs
+Assistant Chief Counsel                                0.2      Associate Governmental Program Analyst                1.8
+Associate Governmental Program Analyst                 0.2      Engineering Geologist                                 7.1
+Attorney                                               0.1      Environmental Scientist                              12.6
+Attorney III                                           1.2      Senior Engineer                                       0.5
+Attorney IV                                            1.7      Senior Environmental Scientist (Spec)                 0.8
+Engineering Geologist                                  2.5      Senior Environmental Scientist (Sup)                  2.5
+Environmental Scientist                                5.0      Senior Water Resources Control Engineer               1.0
+Information Technology Associate                       1.0      Water Resources Control Engineer                      5.6
+Information Technology Manager I                       1.0                                         Total PYs         31.9
+Information Technology Specialist I                    2.0
+Information Technology Specialist III                  1.0
+                                                                                      Land Disposal
+Sanitary Engineering Associate                         1.2
+                                                                Classification                                  # of PYs
+Senior Engineer                                        0.7
+                                                                Associate Governmental Program Analyst                0.7
+Senior Environmental Scientist (Spec)                  0.4
+                                                                Attorney IV                                           0.3
+Senior Environmental Scientist (Sup)                   1.0
+                                                                Engineering Geologist                                10.5
+Senior Water Resources Control Engineer               14.0
+                                                                Environmental Scientist                               1.0
+Supervising Engineering Geologist                      0.2
+Supervising Water Resources Control                             Sanitary Engineering Associate                        0.6
+Engineer                                              0.7       Senior Engineer                                       4.9
+Water Resources Control Engineer                     62.7       Senior Environmental Scientist (Sup)                  0.2
+                                     Total PYs       96.8       Senior Water Resources Control Engineer               0.8
+                                                                Supervising Engineering Geologist                     0.9
+                                                                Supervising Water Resources Control
+                                                                Engineer                                              0.5
+                                                                Water Resources Control Engineer                      8.8
+                                                                                                    Total PYs        29.2
+
+
+
+Water Quality Fees Stakeholder Meeting – March 7, 2024                                                    Attachment 2
+                                        Waste Discharge Permit Fund (WDPF)
+                                    Total Positions by Program and Classification
+                                                      FY 2022­23
+
+
+
+                     Stormwater                                                      Cannabis
+Classification                                 # of PYs       Classification                                 # of PYs
+Assistant Chief Counsel                              0.5      Associate Governmental Program Analyst               5.0
+Attorney III                                         0.6      Engineering Geologist                                4.8
+Attorney IV                                          0.9      Environmental Scientist                              7.0
+C.E.A.                                               0.3      Personnel Specialist                                 1.0
+Engineering Geologist                                8.8      Senior Engineer                                      1.0
+Environmental Scientist                             24.1      Senior Environmental Scientist (Sup)                 0.9
+Environmental Program Manager I (Sup)                0.4      Senior Legal Analyst                                 1.0
+Research Data Specialist II                          1.0      Senior Water Resources Control Engineer              2.0
+Sanitary Engineering Associate                       2.2      Staff Services Analyst                               1.0
+Senior Engineer                                      1.5      Water Resources Control Engineer                     3.0
+Senior Environmental Scientist (Spec)                2.0                                         Total PYs        26.7
+Senior Environmental Scientist (Sup)                 7.0
+Senior Water Resources Control Engineer              9.2
+                                                                            Confined Animal Facilities
+Staff Services Analyst                               1.0
+                                                              Classification                                 # of PYs
+Supervising Engineering Geologist                    0.5
+Supervising Water Resources Control                           Engineering Geologist                                5.9
+Engineer                                            1.8       Environmental Scientist                              1.2
+Water Resources Control Engineer                   40.3       Senior Engineer                                      1.0
+                                   Total PYs      102.1       Senior Water Resources Control Engineer              1.1
+                                                              Supervising Engineering Geologist                    0.3
+                                                              Supervising Water Resources Control
+                                                              Engineer                                             0.6
+                                                              Water Resources Control Engineer                     5.3
+                                                                                                Total PYs         15.4
+
+
+
+
+Water Quality Fees Stakeholder Meeting – March 7, 2024                                                   Attachment 2
+                                         Waste Discharge Permit Fund (WDPF)
+                                     Total Positions by Program and Classification
+                                                       FY 2022­23
+
+
+
+                         WDR                                                 Water Quality Certification
+Classification                                  # of PYs       Classification                                 # of PYs
+Assistant Chief Counsel                               0.4      Associate Governmental Program Analyst               0.5
+Associate Governmental Program Analyst                1.3      Attorney                                             1.0
+Attorney                                              0.6      Engineering Geologist                                6.2
+Attorney III                                          0.5      Environmental Program Manager I (Sup)                1.5
+Attorney IV                                           3.8      Environmental Scientist                             31.5
+Engineering Geologist                                22.4      Senior Engineer                                      1.0
+Environmental Program Manager I (Sup)                 0.3      Senior Environmental Scientist (Spec)                0.8
+Environmental Scientist                               7.5      Senior Environmental Scientist (Sup)                 6.4
+Information Technology Specialist I                   1.0      Senior Water Resources Control Engineer              1.5
+Principal Water Resources Control Engineer            0.5      Water Resources Control Engineer                     7.7
+Sanitary Engineering Associate                        1.5                                         Total PYs        58.1
+Senior Engineer                                       4.7
+Senior Environmental Scientist (Spec)                 0.2
+Senior Environmental Scientist (Sup)                  2.9
+Senior Water Resources Control Engineer               8.0
+Supervising Engineering Geologist                     1.9
+Supervising Water Resources Control
+Engineer                                             1.2
+Water Resources Control Engineer                    40.6
+                                    Total PYs       99.3
+
+
+
+
+Water Quality Fees Stakeholder Meeting – March 7, 2024                                                     Attachment 2
+                               WDPF Fund Condition
+                                     ($000)
+
+
+
+                                                                 FY 24-25       FY 24-25
+                                                                  No Fee        With Fee
+                                                    FY 23-24     Changes        Changes
+                                       FY 22-23    (Forecast)   (Forecast)     (Forecast)
+FEE PROGRAM
+Beginning Balance                         $9,477     $10,675       $7,289         $7,289
+   Prior Year Adjustments1              ($1,539)          $0           $0             $0
+         Adjusted Beginning Balance       $7,938     $10,675       $7,289         $7,289
+Revenue
+   Regulatory Fees                     $177,454     $187,944     $187,944       $200,354
+   Other ²                                 $931         $689         $689           $689
+Operating Transfers from Coronavirus
+Relief Fund                                  $0           $0           $0             $0
+Revenue Transfer from WDPF to
+General Fund AB 84 per GC Section
+20825.1 (c).                               $155           $0           $0             $0
+         Total Fee Program Revenue     $178,540     $188,633     $188,633       $201,043
+Expenditures
+   Water Board State Operations        $160,986     $175,741     $184,473       $184,473
+   Local Assistance ³                    $1,800       $1,800       $1,800         $1,800
+   Other State Operations ⁴             $13,017      $14,478      $14,081        $14,081
+    Total Fee Program Expenditures     $175,803     $192,019     $200,354       $200,354
+
+GAIN/ (LOSS)                             $2,737      ($3,386)    ($11,721)          $689
+       Fee Program Ending Balance       $10,675        $7,289     ($4,432)        $7,978
+FUND RESERVE                              6.1%          3.8%        -2.2%          4.0%
+
+
+
+
+Water Quality Fees Stakeholder Meeting – March 7, 2024                       Attachment 3
+                                  WDPF Fund Condition
+                                        ($000)
+
+
+
+                                                                  FY 23-24       FY 23-24
+                                                                   No Fee        With Fee
+                                                     FY 22-23     Changes        Changes
+                                                    (Forecast)   (Forecast)     (Forecast)
+    FINES & PENALTIES
+    Beginning Balance                      $3,458      $4,327       $4,215         $4,215
+    Revenue
+       Penalty Assessments                 $1,146        $900         $900           $900
+                     Total F&P Revenue     $1,146        $900         $900           $900
+    Expenditures
+       Water Recycling ⁵                     $165        $472         $481           $481
+       Regional Water Planning ⁵             $112        $540         $541           $541
+                 Total F&P Expenditures      $277      $1,012       $1,022         $1,022
+    GAIN/ (LOSS)                             $869      ($112)       ($122)         ($122)
+      Fines & Penalties Ending Balance     $4,327      $4,215       $4,093         $4,093
+    WDPF FUND BALANCE                     $15,002     $11,504       ($339)        $12,071
+
+
+1
+  Most adjustments represent unspent contract dollars that revert to the Fund.
+2
+  Other revenue includes interest from the state’s pooled money investment fund and
+  escheat from unclaimed checks.
+3
+  Local Assistance for Beach Monitoring
+4
+  Other state operations includes appropriations for Cal/EPA, FI$CAL, Pro Rata, and the
+  State Controller’s Office.
+5
+  Legislative Augmentation. Funded by revenue received from fines and penalties.
+
+
+
+
+Water Quality Fees Stakeholder Meeting – March 7, 2024                        Attachment 3
+                                               WDPF Budget Cost Drivers
+                                                     FY 2024­25
+                                                       ($000)
+
+
+
+                                                                FY 2024­25
+                                        FY 2023­24              Governor's
+                                                                                            Net         Percent
+ Waste Discharge Permit Fund            Fee­Setting          January Proposed
+                                                                                        Difference      Change
+                                          Budget                Fee­Setting
+                                                                  Budget
+
+ Governor's Proposed Budget               $187,763                $200,354                $12,591           6.7%
+
+
+                                                                             Increase        Percent
+ FY 2024­25 Budget Cost Drivers                                               Amount         Change
+ State Operations¹                                                               $5,692              3.0%
+ Pro Rata                                                                      ($1,140)             -0.6%
+  24-25 BCP Gualala River TMDL Stipulated Settlement Agreement²                  $1,706              0.9%
+  24-25 BCP Information Security and Privacy Office Staffing²                      $215              0.1%
+  24-25 BCP Resource Needs to Address Impacts on Project
+  Permitting Resulting from Recent Supreme Court Decisions³                     $6,118            3.3%
+                                                                 Totals       $12,591             6.7%
+¹ Control Section Item 9800 Employee Compensation, 3.60 Retirement and Healthcare Costs.
+² Allocated to all WDPF programs.
+³ Allocated to the Water Quality Certification (401) program. For FY 25-26 there will be an allocation to
+   the Stormwater program.
+
+
+
+
+Water Quality Fees Stakeholder Meeting – March 7, 2024                                                             Attachment 4
+                                                WDPF Program Budget Detail
+                                                       FY 2024­25
+                                                         ($000)
+
+
+                 A                       B                 C                D                E                 F
+                                                                          (B­C)            (C+D)
+                                                                       Forecasted                          Average
+                                     FY 24­25          FY 24­25                           FY 24­25
+                                                                         Revenue                           Program
+    WDPF Program                    Fee­Setting        Revenue                         Total Adjusted
+                                                                        Increase /                         Percent
+                                     Budget¹           Forecast                          Revenue
+                                                                       (Decrease)                          Change
+    WDR                               $48,634          $46,018           $2,617           $48,634            5.7%
+    Land Disposal                     $15,598          $15,328            $270            $15,598            1.8%
+    WQC (401 Cert)                    $25,058          $17,944           $7,114           $25,058            39.6%
+    NPDES Stormwater                  $43,717          $43,383            $334            $43,717            0.8%
+    NPDES Wastewater                  $46,355          $45,447            $908            $46,355            2.0%
+    CAF                               $6,780            $6,411            $369             $6,780            5.8%
+    Ag Lands (ILRP)                   $9,972            $9,413            $559             $9,972            5.9%
+    Cannabis                          $4,239            $4,000            $239             $4,239            6.0%
+                        TOTAL:       $200,354          $187,944          $12,410          $200,354
+
+1
+    Includes redirected expenditures for foundational programs like Basin Planning, TMDL, monitoring, enforcement,
+    employee compensation, retirement, health care costs and pro rata.
+
+
+
+
+Water Quality Fees Stakeholder Meeting – March 7, 2024                                                      Attachment 5
+

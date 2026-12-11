@@ -1,0 +1,52 @@
+PARTIAL TEXT EXTRACT - State Water Resources Control Board, Annual Fee Report, Fiscal Year 2023-24
+Source URL: https://www.waterboards.ca.gov/resources/fees/water_quality/docs/fees-report-fy2324.pdf
+Retrieved: 2026-12-11
+
+Provenance note: the PDF itself is NOT saved here. waterboards.ca.gov served a bot challenge to
+command-line downloads and the Wayback Machine has no copy, so the file was opened in a browser
+and the text of page 2 (end) and page 3 (Table 1) was decoded from the PDF content streams.
+Footnote superscripts and some drop-cap/initial letters were lost in decoding ("able 1" = "Table 1").
+Re-download the PDF by hand to replace this extract.
+
+--- end of page 2 ---
+II. EXPENDITURE OF ANNUAL FEES COLLECTED PURSUANT TO WATER CODE SECTION 13260
+As Table 1 indicates, the fee setting budget for the WDPF for Fiscal Year 2023-24 was
+approximately $188.0 million, including appropriations for the State Water Board, California
+Environmental Protection Agency and State Controller's Office, and the adjusted beginning
+balance was $8 million.  Total revenue was $191.7
+--- page 3 ---
+million, including $433,000 in fines and penalty revenue and $3.2 million in other
+revenue and total expenditures were $177.0 million.
+
+Table 1.  WDPF Financial Summary (in thousands)
+Budget                                  $188,053
+Beginning Fund Balance                  $11,545
+Prior Year Adjustments                  ($3,531)
+Adjusted Beginning Fund Balance         $8,014
+Revenue
+  Fee Revenue                           $188,049
+  Fines and Penalty Revenue             $433
+  Other Revenue                         $3,208
+Total Revenue                           $191,690
+Expenditures
+  WDR                                   $41,961
+  Land Disposal                         $11,870
+  Water Quality (401) Certification     $19,561
+  Storm Water                           $40,454
+  NPDES                                 $40,783
+  Confined Animal Facilities            $6,371
+  Irrigated Lands                       $9,711
+  Cannabis                              $5,455
+Subtotal                                $176,166
+  Other Expenditures                    $821
+Total Expenditures                      $176,987
+Over/(Under)                            $14,703
+Ending Fund Balance                     $22,717
+
+Footnotes (numbering lost):
+Prior year adjustments to align to the Fund Condition Statement
+Income from surplus money investments and escheat of unclaimed checks.
+Includes Local Assistance expenditure allocated to all core regulatory programs
+Includes various state operations charges for other agencies.
+This total includes fines and penalty revenue from both the current and previous fiscal years
+and may only be expended with approval from the legislature.
